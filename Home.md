@@ -8,7 +8,7 @@ WARP= i1
 * Proton
 https://protontestguide.github.io/ProtonVPN-Converter
 * Выбираете файл конфига > ниже для AWG > галку на AWG 1.5
-
+* Не подключалось пока не включил полное шифрование DNS запросов.
 -----------------
 
 В настройках заполняете только параметр: jc - jmin - jmax - i1 (I1)

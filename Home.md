@@ -3,6 +3,7 @@ WARP= i1
 
 -----------------
 Вставлять вместе с **<b хххх >**
+- https://generator-warp-config.vercel.app/
 
 -----------------
 * Proton

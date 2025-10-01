@@ -18,7 +18,7 @@ https://protontestguide.github.io/ProtonVPN-Converter
 AX6S
 - **mediatek - mt7622 - aarch64_cortex-a53**
 
-AX3000T / AX6000 / routerich_ax3000 / glinet_gl-mtXXX
+AX3000T / AX6000 / routerich_ax3000 
 - **mediatek - filogic - aarch64_cortex-a53**
 
 xiaomi_redmi-router-ac2100

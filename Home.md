@@ -14,7 +14,7 @@ WARP= i1
 
 https://protontestguide.github.io/ProtonVPN-Converter
 * Выбираете файл конфига > ниже для AWG > галку на AWG 1.5
-  - jc - jmin - jmax к примеру 7-23-122
+  - jc - jmin - jmax - к примеру 7-23-122
 -----------------
 
 * В настройках заполняете только параметр: jc - jmin - jmax - i1 (I1)

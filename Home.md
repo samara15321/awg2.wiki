@@ -20,6 +20,10 @@ https://protontestguide.github.io/ProtonVPN-Converter
 * В настройках заполняете только параметр: jc - jmin - jmax - i1 (I1)
 
 ----------------
+
+* Для смены работы с кмод на -go. после удаления кмод, нужен рестарт роутера.
+
+---------------
 AX6S
 - **mediatek - mt7622 - aarch64_cortex-a53**
 

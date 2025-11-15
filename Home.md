@@ -8,7 +8,8 @@ WARP= i1
 
 -----------------
 Вставлять вместе с **<b хххх >**
-- https://generator-warp-config.vercel.app
+- https://generator-warp-config.vercel.app - можно вариант 3
+- можно взять конфиг от warp и ниже сгенерить для него i1 параметр (в протоне)
 
 -----------------
 - Proton

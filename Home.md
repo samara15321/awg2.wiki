@@ -2,6 +2,8 @@
 - т.к. не разрешено пока по умолчанию ставить сторонние пакеты.
 - выполните в терминале:
 `echo "allow_untrusted = yes" >> /etc/apk/apk.conf`
+- выключить эту опцию:
+- `sed -i '/allow_untrusted/d' /etc/apk/apk.conf 2>/dev/null || true`
 
 ---------------------------
 

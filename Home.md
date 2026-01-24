@@ -40,13 +40,3 @@ https://protontestguide.github.io/ProtonVPN-Converter
 * Для смены работы с кмод на -go. нужен рестарт роутера.
 
 -----------------
-AX6S
-- **mediatek - mt7622 - aarch64_cortex-a53**
-
-AX3000T / AX6000 / routerich_ax3000 
-- **mediatek - filogic - aarch64_cortex-a53**
-
-xiaomi_redmi-router-ac2100
-- **ramips - mt7621 - mipsel_24k**
-
------------------------
